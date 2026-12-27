@@ -1,0 +1,43 @@
+{
+  "name": "ncs-visiting-card",
+  "version": "1.0.0",
+  "description": "NCS visiting card editor",
+  "author": "Nur Computer & Stationary",
+  "main": "electron/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.5.3",
+    "@capacitor/core": "^8.5.3",
+    "@capacitor/filesystem": "^8.1.5",
+    "@capacitor/share": "^8.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.5.3",
+    "electron": "^44.11.5",
+    "electron-builder": "^26.15.3"
+  },
+  "build": {
+    "appId": "com.ncs.visitingcard",
+    "productName": "NCS Visiting Card",
+    "files": [
+      "electron/**",
+      "www/**"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "artifactName": "NCS-Visiting-Card-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "NCS-Visiting-Card-Portable-${version}.${ext}"
+    }
+  }
+}
