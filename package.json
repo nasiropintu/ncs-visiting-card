@@ -1,6 +1,6 @@
 {
   "name": "ncs-visiting-card",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "NCS visiting card editor",
   "author": "Nur Computer & Stationary",
   "main": "electron/main.js",
